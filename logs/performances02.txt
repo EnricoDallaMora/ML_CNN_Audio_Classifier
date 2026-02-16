@@ -1,0 +1,1296 @@
+============================================================
+Run started at: 2026-02-11 12:27:29.084396
+Logging to: logs\performances02.txt
+============================================================
+Device: cuda:0
+Fold 1: train mean=-13.3160, std=32.3721
+class counts: [900, 393, 900, 900, 900, 904, 339, 880, 843, 900]
+[epoch 1, batch   200] loss: 1.902
+[epoch 1] train_acc=0.303
+[epoch 1] test_acc=0.291
+
+[epoch 2, batch   200] loss: 1.580
+[epoch 2] train_acc=0.428
+[epoch 2] test_acc=0.494
+
+[epoch 3, batch   200] loss: 1.448
+[epoch 3] train_acc=0.478
+[epoch 3] test_acc=0.613
+
+[epoch 4, batch   200] loss: 1.355
+[epoch 4] train_acc=0.504
+[epoch 4] test_acc=0.560
+
+[epoch 5, batch   200] loss: 1.296
+[epoch 5] train_acc=0.527
+[epoch 5] test_acc=0.584
+
+[epoch 6, batch   200] loss: 1.244
+[epoch 6] train_acc=0.547
+[epoch 6] test_acc=0.496
+
+[epoch 7, batch   200] loss: 1.195
+[epoch 7] train_acc=0.557
+[epoch 7] test_acc=0.452
+
+[epoch 8, batch   200] loss: 1.158
+[epoch 8] train_acc=0.578
+[epoch 8] test_acc=0.580
+
+[epoch 9, batch   200] loss: 1.129
+[epoch 9] train_acc=0.587
+[epoch 9] test_acc=0.651
+
+[epoch 10, batch   200] loss: 1.091
+[epoch 10] train_acc=0.590
+[epoch 10] test_acc=0.595
+
+[epoch 11, batch   200] loss: 1.072
+[epoch 11] train_acc=0.609
+[epoch 11] test_acc=0.537
+
+[epoch 12, batch   200] loss: 1.068
+[epoch 12] train_acc=0.614
+[epoch 12] test_acc=0.581
+
+[epoch 13, batch   200] loss: 1.023
+[epoch 13] train_acc=0.630
+[epoch 13] test_acc=0.617
+
+[epoch 14, batch   200] loss: 1.014
+[epoch 14] train_acc=0.637
+[epoch 14] test_acc=0.454
+
+[epoch 15, batch   200] loss: 1.015
+[epoch 15] train_acc=0.625
+[epoch 15] test_acc=0.667
+
+[epoch 16, batch   200] loss: 0.973
+[epoch 16] train_acc=0.648
+[epoch 16] test_acc=0.685
+
+[epoch 17, batch   200] loss: 0.964
+[epoch 17] train_acc=0.645
+[epoch 17] test_acc=0.652
+
+[epoch 18, batch   200] loss: 0.963
+[epoch 18] train_acc=0.652
+[epoch 18] test_acc=0.637
+
+[epoch 19, batch   200] loss: 0.933
+[epoch 19] train_acc=0.659
+[epoch 19] test_acc=0.658
+
+[epoch 20, batch   200] loss: 0.939
+[epoch 20] train_acc=0.658
+[epoch 20] test_acc=0.712
+
+[epoch 21, batch   200] loss: 0.914
+[epoch 21] train_acc=0.667
+[epoch 21] test_acc=0.748
+
+[epoch 22, batch   200] loss: 0.911
+[epoch 22] train_acc=0.670
+[epoch 22] test_acc=0.717
+
+[epoch 23, batch   200] loss: 0.909
+[epoch 23] train_acc=0.670
+[epoch 23] test_acc=0.708
+
+[epoch 24, batch   200] loss: 0.898
+[epoch 24] train_acc=0.676
+[epoch 24] test_acc=0.770
+
+[epoch 25, batch   200] loss: 0.903
+[epoch 25] train_acc=0.665
+[epoch 25] test_acc=0.698
+
+[epoch 26, batch   200] loss: 0.878
+[epoch 26] train_acc=0.679
+[epoch 26] test_acc=0.761
+
+[epoch 27, batch   200] loss: 0.885
+[epoch 27] train_acc=0.684
+[epoch 27] test_acc=0.759
+
+[epoch 28, batch   200] loss: 0.880
+[epoch 28] train_acc=0.684
+[epoch 28] test_acc=0.748
+
+[epoch 29, batch   200] loss: 0.889
+[epoch 29] train_acc=0.680
+[epoch 29] test_acc=0.759
+
+[epoch 30, batch   200] loss: 0.875
+[epoch 30] train_acc=0.673
+[epoch 30] test_acc=0.749
+
+
+ 
+ 
+Test fold 1: accuracy=0.7491 | time=294.21s | saved=models/model_testfold_1.pt
+ 
+ 
+
+Fold 2: train mean=-13.1501, std=32.1959
+class counts: [900, 387, 900, 900, 900, 900, 339, 880, 838, 900]
+[epoch 1, batch   200] loss: 1.924
+[epoch 1] train_acc=0.275
+[epoch 1] test_acc=0.351
+
+[epoch 2, batch   200] loss: 1.642
+[epoch 2] train_acc=0.391
+[epoch 2] test_acc=0.338
+
+[epoch 3, batch   200] loss: 1.482
+[epoch 3] train_acc=0.465
+[epoch 3] test_acc=0.444
+
+[epoch 4, batch   200] loss: 1.394
+[epoch 4] train_acc=0.488
+[epoch 4] test_acc=0.509
+
+[epoch 5, batch   200] loss: 1.342
+[epoch 5] train_acc=0.507
+[epoch 5] test_acc=0.538
+
+[epoch 6, batch   200] loss: 1.267
+[epoch 6] train_acc=0.537
+[epoch 6] test_acc=0.533
+
+[epoch 7, batch   200] loss: 1.220
+[epoch 7] train_acc=0.555
+[epoch 7] test_acc=0.588
+
+[epoch 8, batch   200] loss: 1.161
+[epoch 8] train_acc=0.584
+[epoch 8] test_acc=0.613
+
+[epoch 9, batch   200] loss: 1.141
+[epoch 9] train_acc=0.582
+[epoch 9] test_acc=0.515
+
+[epoch 10, batch   200] loss: 1.124
+[epoch 10] train_acc=0.582
+[epoch 10] test_acc=0.559
+
+[epoch 11, batch   200] loss: 1.084
+[epoch 11] train_acc=0.592
+[epoch 11] test_acc=0.613
+
+[epoch 12, batch   200] loss: 1.062
+[epoch 12] train_acc=0.602
+[epoch 12] test_acc=0.511
+
+[epoch 13, batch   200] loss: 1.035
+[epoch 13] train_acc=0.610
+[epoch 13] test_acc=0.530
+
+[epoch 14, batch   200] loss: 1.031
+[epoch 14] train_acc=0.620
+[epoch 14] test_acc=0.672
+
+[epoch 15, batch   200] loss: 1.011
+[epoch 15] train_acc=0.628
+[epoch 15] test_acc=0.599
+
+[epoch 16, batch   200] loss: 1.004
+[epoch 16] train_acc=0.632
+[epoch 16] test_acc=0.546
+
+[epoch 17, batch   200] loss: 0.989
+[epoch 17] train_acc=0.631
+[epoch 17] test_acc=0.512
+
+[epoch 18, batch   200] loss: 0.958
+[epoch 18] train_acc=0.644
+[epoch 18] test_acc=0.606
+
+[epoch 19, batch   200] loss: 0.943
+[epoch 19] train_acc=0.645
+[epoch 19] test_acc=0.620
+
+[epoch 20, batch   200] loss: 0.950
+[epoch 20] train_acc=0.652
+[epoch 20] test_acc=0.659
+
+[epoch 21, batch   200] loss: 0.924
+[epoch 21] train_acc=0.658
+[epoch 21] test_acc=0.597
+
+[epoch 22, batch   200] loss: 0.929
+[epoch 22] train_acc=0.658
+[epoch 22] test_acc=0.643
+
+[epoch 23, batch   200] loss: 0.927
+[epoch 23] train_acc=0.657
+[epoch 23] test_acc=0.650
+
+[epoch 24, batch   200] loss: 0.893
+[epoch 24] train_acc=0.671
+[epoch 24] test_acc=0.645
+
+[epoch 25, batch   200] loss: 0.907
+[epoch 25] train_acc=0.660
+[epoch 25] test_acc=0.657
+
+[epoch 26, batch   200] loss: 0.893
+[epoch 26] train_acc=0.668
+[epoch 26] test_acc=0.657
+
+[epoch 27, batch   200] loss: 0.906
+[epoch 27] train_acc=0.674
+[epoch 27] test_acc=0.670
+
+[epoch 28, batch   200] loss: 0.891
+[epoch 28] train_acc=0.674
+[epoch 28] test_acc=0.646
+
+[epoch 29, batch   200] loss: 0.893
+[epoch 29] train_acc=0.669
+[epoch 29] test_acc=0.657
+
+[epoch 30, batch   200] loss: 0.888
+[epoch 30] train_acc=0.667
+[epoch 30] test_acc=0.658
+
+
+ 
+ 
+Test fold 2: accuracy=0.6577 | time=596.84s | saved=models/model_testfold_2.pt
+ 
+ 
+
+Fold 3: train mean=-13.8529, std=32.6156
+class counts: [900, 386, 900, 900, 900, 893, 338, 880, 810, 900]
+[epoch 1, batch   200] loss: 1.888
+[epoch 1] train_acc=0.311
+[epoch 1] test_acc=0.302
+
+[epoch 2, batch   200] loss: 1.539
+[epoch 2] train_acc=0.438
+[epoch 2] test_acc=0.394
+
+[epoch 3, batch   200] loss: 1.397
+[epoch 3] train_acc=0.497
+[epoch 3] test_acc=0.335
+
+[epoch 4, batch   200] loss: 1.295
+[epoch 4] train_acc=0.533
+[epoch 4] test_acc=0.398
+
+[epoch 5, batch   200] loss: 1.242
+[epoch 5] train_acc=0.545
+[epoch 5] test_acc=0.507
+
+[epoch 6, batch   200] loss: 1.181
+[epoch 6] train_acc=0.575
+[epoch 6] test_acc=0.492
+
+[epoch 7, batch   200] loss: 1.183
+[epoch 7] train_acc=0.571
+[epoch 7] test_acc=0.493
+
+[epoch 8, batch   200] loss: 1.110
+[epoch 8] train_acc=0.595
+[epoch 8] test_acc=0.405
+
+[epoch 9, batch   200] loss: 1.085
+[epoch 9] train_acc=0.607
+[epoch 9] test_acc=0.547
+
+[epoch 10, batch   200] loss: 1.070
+[epoch 10] train_acc=0.610
+[epoch 10] test_acc=0.498
+
+[epoch 11, batch   200] loss: 1.054
+[epoch 11] train_acc=0.624
+[epoch 11] test_acc=0.522
+
+[epoch 12, batch   200] loss: 1.016
+[epoch 12] train_acc=0.635
+[epoch 12] test_acc=0.552
+
+[epoch 13, batch   200] loss: 1.000
+[epoch 13] train_acc=0.635
+[epoch 13] test_acc=0.419
+
+[epoch 14, batch   200] loss: 0.971
+[epoch 14] train_acc=0.649
+[epoch 14] test_acc=0.539
+
+[epoch 15, batch   200] loss: 0.940
+[epoch 15] train_acc=0.663
+[epoch 15] test_acc=0.558
+
+[epoch 16, batch   200] loss: 0.947
+[epoch 16] train_acc=0.658
+[epoch 16] test_acc=0.591
+
+[epoch 17, batch   200] loss: 0.910
+[epoch 17] train_acc=0.669
+[epoch 17] test_acc=0.586
+
+[epoch 18, batch   200] loss: 0.922
+[epoch 18] train_acc=0.673
+[epoch 18] test_acc=0.587
+
+[epoch 19, batch   200] loss: 0.894
+[epoch 19] train_acc=0.673
+[epoch 19] test_acc=0.577
+
+[epoch 20, batch   200] loss: 0.889
+[epoch 20] train_acc=0.681
+[epoch 20] test_acc=0.612
+
+[epoch 21, batch   200] loss: 0.877
+[epoch 21] train_acc=0.688
+[epoch 21] test_acc=0.596
+
+[epoch 22, batch   200] loss: 0.876
+[epoch 22] train_acc=0.690
+[epoch 22] test_acc=0.545
+
+[epoch 23, batch   200] loss: 0.873
+[epoch 23] train_acc=0.681
+[epoch 23] test_acc=0.619
+
+[epoch 24, batch   200] loss: 0.870
+[epoch 24] train_acc=0.688
+[epoch 24] test_acc=0.583
+
+[epoch 25, batch   200] loss: 0.868
+[epoch 25] train_acc=0.692
+[epoch 25] test_acc=0.586
+
+[epoch 26, batch   200] loss: 0.848
+[epoch 26] train_acc=0.690
+[epoch 26] test_acc=0.602
+
+[epoch 27, batch   200] loss: 0.846
+[epoch 27] train_acc=0.692
+[epoch 27] test_acc=0.603
+
+[epoch 28, batch   200] loss: 0.848
+[epoch 28] train_acc=0.697
+[epoch 28] test_acc=0.600
+
+[epoch 29, batch   200] loss: 0.837
+[epoch 29] train_acc=0.699
+[epoch 29] test_acc=0.594
+
+[epoch 30, batch   200] loss: 0.858
+[epoch 30] train_acc=0.698
+[epoch 30] test_acc=0.600
+
+
+ 
+ 
+Test fold 3: accuracy=0.6000 | time=416.58s | saved=models/model_testfold_3.pt
+ 
+ 
+
+Fold 4: train mean=-13.3257, std=32.2599
+class counts: [900, 370, 900, 900, 900, 893, 336, 880, 763, 900]
+[epoch 1, batch   200] loss: 1.909
+[epoch 1] train_acc=0.291
+[epoch 1] test_acc=0.329
+
+[epoch 2, batch   200] loss: 1.573
+[epoch 2] train_acc=0.434
+[epoch 2] test_acc=0.214
+
+[epoch 3, batch   200] loss: 1.430
+[epoch 3] train_acc=0.472
+[epoch 3] test_acc=0.430
+
+[epoch 4, batch   200] loss: 1.340
+[epoch 4] train_acc=0.502
+[epoch 4] test_acc=0.474
+
+[epoch 5, batch   200] loss: 1.255
+[epoch 5] train_acc=0.534
+[epoch 5] test_acc=0.428
+
+[epoch 6, batch   200] loss: 1.223
+[epoch 6] train_acc=0.552
+[epoch 6] test_acc=0.532
+
+[epoch 7, batch   200] loss: 1.165
+[epoch 7] train_acc=0.572
+[epoch 7] test_acc=0.508
+
+[epoch 8, batch   200] loss: 1.134
+[epoch 8] train_acc=0.571
+[epoch 8] test_acc=0.618
+
+[epoch 9, batch   200] loss: 1.107
+[epoch 9] train_acc=0.589
+[epoch 9] test_acc=0.562
+
+[epoch 10, batch   200] loss: 1.067
+[epoch 10] train_acc=0.604
+[epoch 10] test_acc=0.570
+
+[epoch 11, batch   200] loss: 1.041
+[epoch 11] train_acc=0.613
+[epoch 11] test_acc=0.614
+
+[epoch 12, batch   200] loss: 1.049
+[epoch 12] train_acc=0.614
+[epoch 12] test_acc=0.589
+
+[epoch 13, batch   200] loss: 1.021
+[epoch 13] train_acc=0.623
+[epoch 13] test_acc=0.481
+
+[epoch 14, batch   200] loss: 0.984
+[epoch 14] train_acc=0.632
+[epoch 14] test_acc=0.534
+
+[epoch 15, batch   200] loss: 0.997
+[epoch 15] train_acc=0.637
+[epoch 15] test_acc=0.598
+
+[epoch 16, batch   200] loss: 0.983
+[epoch 16] train_acc=0.632
+[epoch 16] test_acc=0.554
+
+[epoch 17, batch   200] loss: 0.939
+[epoch 17] train_acc=0.655
+[epoch 17] test_acc=0.625
+
+[epoch 18, batch   200] loss: 0.920
+[epoch 18] train_acc=0.656
+[epoch 18] test_acc=0.639
+
+[epoch 19, batch   200] loss: 0.919
+[epoch 19] train_acc=0.665
+[epoch 19] test_acc=0.664
+
+[epoch 20, batch   200] loss: 0.918
+[epoch 20] train_acc=0.657
+[epoch 20] test_acc=0.684
+
+[epoch 21, batch   200] loss: 0.899
+[epoch 21] train_acc=0.668
+[epoch 21] test_acc=0.676
+
+[epoch 22, batch   200] loss: 0.903
+[epoch 22] train_acc=0.667
+[epoch 22] test_acc=0.656
+
+[epoch 23, batch   200] loss: 0.891
+[epoch 23] train_acc=0.670
+[epoch 23] test_acc=0.673
+
+[epoch 24, batch   200] loss: 0.870
+[epoch 24] train_acc=0.681
+[epoch 24] test_acc=0.699
+
+[epoch 25, batch   200] loss: 0.890
+[epoch 25] train_acc=0.678
+[epoch 25] test_acc=0.681
+
+[epoch 26, batch   200] loss: 0.861
+[epoch 26] train_acc=0.686
+[epoch 26] test_acc=0.680
+
+[epoch 27, batch   200] loss: 0.844
+[epoch 27] train_acc=0.691
+[epoch 27] test_acc=0.679
+
+[epoch 28, batch   200] loss: 0.846
+[epoch 28] train_acc=0.684
+[epoch 28] test_acc=0.692
+
+[epoch 29, batch   200] loss: 0.849
+[epoch 29] train_acc=0.684
+[epoch 29] test_acc=0.699
+
+[epoch 30, batch   200] loss: 0.853
+[epoch 30] train_acc=0.691
+[epoch 30] test_acc=0.678
+
+
+ 
+ 
+Test fold 4: accuracy=0.6778 | time=234.61s | saved=models/model_testfold_4.pt
+ 
+ 
+
+Fold 5: train mean=-13.3992, std=32.1489
+class counts: [900, 331, 900, 900, 900, 893, 334, 880, 858, 900]
+[epoch 1, batch   200] loss: 1.918
+[epoch 1] train_acc=0.287
+[epoch 1] test_acc=0.378
+
+[epoch 2, batch   200] loss: 1.619
+[epoch 2] train_acc=0.403
+[epoch 2] test_acc=0.471
+
+[epoch 3, batch   200] loss: 1.478
+[epoch 3] train_acc=0.453
+[epoch 3] test_acc=0.502
+
+[epoch 4, batch   200] loss: 1.376
+[epoch 4] train_acc=0.489
+[epoch 4] test_acc=0.455
+
+[epoch 5, batch   200] loss: 1.326
+[epoch 5] train_acc=0.523
+[epoch 5] test_acc=0.544
+
+[epoch 6, batch   200] loss: 1.247
+[epoch 6] train_acc=0.546
+[epoch 6] test_acc=0.596
+
+[epoch 7, batch   200] loss: 1.208
+[epoch 7] train_acc=0.565
+[epoch 7] test_acc=0.405
+
+[epoch 8, batch   200] loss: 1.180
+[epoch 8] train_acc=0.573
+[epoch 8] test_acc=0.603
+
+[epoch 9, batch   200] loss: 1.161
+[epoch 9] train_acc=0.575
+[epoch 9] test_acc=0.619
+
+[epoch 10, batch   200] loss: 1.124
+[epoch 10] train_acc=0.593
+[epoch 10] test_acc=0.582
+
+[epoch 11, batch   200] loss: 1.111
+[epoch 11] train_acc=0.600
+[epoch 11] test_acc=0.647
+
+[epoch 12, batch   200] loss: 1.057
+[epoch 12] train_acc=0.609
+[epoch 12] test_acc=0.579
+
+[epoch 13, batch   200] loss: 1.043
+[epoch 13] train_acc=0.621
+[epoch 13] test_acc=0.640
+
+[epoch 14, batch   200] loss: 1.037
+[epoch 14] train_acc=0.624
+[epoch 14] test_acc=0.652
+
+[epoch 15, batch   200] loss: 1.016
+[epoch 15] train_acc=0.630
+[epoch 15] test_acc=0.598
+
+[epoch 16, batch   200] loss: 0.992
+[epoch 16] train_acc=0.639
+[epoch 16] test_acc=0.632
+
+[epoch 17, batch   200] loss: 0.981
+[epoch 17] train_acc=0.642
+[epoch 17] test_acc=0.568
+
+[epoch 18, batch   200] loss: 0.967
+[epoch 18] train_acc=0.646
+[epoch 18] test_acc=0.655
+
+[epoch 19, batch   200] loss: 0.963
+[epoch 19] train_acc=0.647
+[epoch 19] test_acc=0.639
+
+[epoch 20, batch   200] loss: 0.943
+[epoch 20] train_acc=0.650
+[epoch 20] test_acc=0.686
+
+[epoch 21, batch   200] loss: 0.947
+[epoch 21] train_acc=0.661
+[epoch 21] test_acc=0.730
+
+[epoch 22, batch   200] loss: 0.936
+[epoch 22] train_acc=0.656
+[epoch 22] test_acc=0.698
+
+[epoch 23, batch   200] loss: 0.917
+[epoch 23] train_acc=0.662
+[epoch 23] test_acc=0.671
+
+[epoch 24, batch   200] loss: 0.905
+[epoch 24] train_acc=0.670
+[epoch 24] test_acc=0.699
+
+[epoch 25, batch   200] loss: 0.917
+[epoch 25] train_acc=0.664
+[epoch 25] test_acc=0.701
+
+[epoch 26, batch   200] loss: 0.884
+[epoch 26] train_acc=0.673
+[epoch 26] test_acc=0.737
+
+[epoch 27, batch   200] loss: 0.891
+[epoch 27] train_acc=0.672
+[epoch 27] test_acc=0.723
+
+[epoch 28, batch   200] loss: 0.895
+[epoch 28] train_acc=0.680
+[epoch 28] test_acc=0.732
+
+[epoch 29, batch   200] loss: 0.880
+[epoch 29] train_acc=0.679
+[epoch 29] test_acc=0.735
+
+[epoch 30, batch   200] loss: 0.888
+[epoch 30] train_acc=0.677
+[epoch 30] test_acc=0.733
+
+
+ 
+ 
+Test fold 5: accuracy=0.7329 | time=346.35s | saved=models/model_testfold_5.pt
+ 
+ 
+
+Fold 6: train mean=-13.5183, std=32.3256
+class counts: [900, 401, 900, 900, 900, 893, 328, 932, 855, 900]
+[epoch 1, batch   200] loss: 1.949
+[epoch 1] train_acc=0.276
+[epoch 1] test_acc=0.358
+
+[epoch 2, batch   200] loss: 1.624
+[epoch 2] train_acc=0.404
+[epoch 2] test_acc=0.365
+
+[epoch 3, batch   200] loss: 1.456
+[epoch 3] train_acc=0.465
+[epoch 3] test_acc=0.515
+
+[epoch 4, batch   200] loss: 1.361
+[epoch 4] train_acc=0.506
+[epoch 4] test_acc=0.446
+
+[epoch 5, batch   200] loss: 1.317
+[epoch 5] train_acc=0.506
+[epoch 5] test_acc=0.442
+
+[epoch 6, batch   200] loss: 1.223
+[epoch 6] train_acc=0.549
+[epoch 6] test_acc=0.498
+
+[epoch 7, batch   200] loss: 1.174
+[epoch 7] train_acc=0.566
+[epoch 7] test_acc=0.490
+
+[epoch 8, batch   200] loss: 1.138
+[epoch 8] train_acc=0.576
+[epoch 8] test_acc=0.587
+
+[epoch 9, batch   200] loss: 1.115
+[epoch 9] train_acc=0.583
+[epoch 9] test_acc=0.581
+
+[epoch 10, batch   200] loss: 1.103
+[epoch 10] train_acc=0.600
+[epoch 10] test_acc=0.589
+
+[epoch 11, batch   200] loss: 1.073
+[epoch 11] train_acc=0.598
+[epoch 11] test_acc=0.614
+
+[epoch 12, batch   200] loss: 1.036
+[epoch 12] train_acc=0.622
+[epoch 12] test_acc=0.541
+
+[epoch 13, batch   200] loss: 1.002
+[epoch 13] train_acc=0.628
+[epoch 13] test_acc=0.581
+
+[epoch 14, batch   200] loss: 0.996
+[epoch 14] train_acc=0.634
+[epoch 14] test_acc=0.583
+
+[epoch 15, batch   200] loss: 0.986
+[epoch 15] train_acc=0.638
+[epoch 15] test_acc=0.604
+
+[epoch 16, batch   200] loss: 0.979
+[epoch 16] train_acc=0.647
+[epoch 16] test_acc=0.557
+
+[epoch 17, batch   200] loss: 0.955
+[epoch 17] train_acc=0.646
+[epoch 17] test_acc=0.650
+
+[epoch 18, batch   200] loss: 0.941
+[epoch 18] train_acc=0.658
+[epoch 18] test_acc=0.605
+
+[epoch 19, batch   200] loss: 0.941
+[epoch 19] train_acc=0.658
+[epoch 19] test_acc=0.645
+
+[epoch 20, batch   200] loss: 0.925
+[epoch 20] train_acc=0.668
+[epoch 20] test_acc=0.597
+
+[epoch 21, batch   200] loss: 0.903
+[epoch 21] train_acc=0.674
+[epoch 21] test_acc=0.651
+
+[epoch 22, batch   200] loss: 0.901
+[epoch 22] train_acc=0.671
+[epoch 22] test_acc=0.638
+
+[epoch 23, batch   200] loss: 0.883
+[epoch 23] train_acc=0.673
+[epoch 23] test_acc=0.652
+
+[epoch 24, batch   200] loss: 0.885
+[epoch 24] train_acc=0.677
+[epoch 24] test_acc=0.670
+
+[epoch 25, batch   200] loss: 0.892
+[epoch 25] train_acc=0.678
+[epoch 25] test_acc=0.659
+
+[epoch 26, batch   200] loss: 0.879
+[epoch 26] train_acc=0.680
+[epoch 26] test_acc=0.682
+
+[epoch 27, batch   200] loss: 0.859
+[epoch 27] train_acc=0.695
+[epoch 27] test_acc=0.668
+
+[epoch 28, batch   200] loss: 0.868
+[epoch 28] train_acc=0.692
+[epoch 28] test_acc=0.684
+
+[epoch 29, batch   200] loss: 0.867
+[epoch 29] train_acc=0.684
+[epoch 29] test_acc=0.690
+
+[epoch 30, batch   200] loss: 0.853
+[epoch 30] train_acc=0.690
+[epoch 30] test_acc=0.682
+
+
+ 
+ 
+Test fold 6: accuracy=0.6817 | time=527.81s | saved=models/model_testfold_6.pt
+ 
+ 
+
+Fold 7: train mean=-13.6447, std=32.5293
+class counts: [900, 401, 900, 900, 900, 894, 323, 924, 852, 900]
+[epoch 1, batch   200] loss: 1.955
+[epoch 1] train_acc=0.264
+[epoch 1] test_acc=0.260
+
+[epoch 2, batch   200] loss: 1.638
+[epoch 2] train_acc=0.393
+[epoch 2] test_acc=0.341
+
+[epoch 3, batch   200] loss: 1.496
+[epoch 3] train_acc=0.433
+[epoch 3] test_acc=0.484
+
+[epoch 4, batch   200] loss: 1.397
+[epoch 4] train_acc=0.482
+[epoch 4] test_acc=0.542
+
+[epoch 5, batch   200] loss: 1.338
+[epoch 5] train_acc=0.509
+[epoch 5] test_acc=0.595
+
+[epoch 6, batch   200] loss: 1.270
+[epoch 6] train_acc=0.533
+[epoch 6] test_acc=0.389
+
+[epoch 7, batch   200] loss: 1.216
+[epoch 7] train_acc=0.542
+[epoch 7] test_acc=0.539
+
+[epoch 8, batch   200] loss: 1.210
+[epoch 8] train_acc=0.555
+[epoch 8] test_acc=0.490
+
+[epoch 9, batch   200] loss: 1.172
+[epoch 9] train_acc=0.568
+[epoch 9] test_acc=0.455
+
+[epoch 10, batch   200] loss: 1.131
+[epoch 10] train_acc=0.578
+[epoch 10] test_acc=0.579
+
+[epoch 11, batch   200] loss: 1.119
+[epoch 11] train_acc=0.587
+[epoch 11] test_acc=0.635
+
+[epoch 12, batch   200] loss: 1.092
+[epoch 12] train_acc=0.599
+[epoch 12] test_acc=0.592
+
+[epoch 13, batch   200] loss: 1.059
+[epoch 13] train_acc=0.611
+[epoch 13] test_acc=0.632
+
+[epoch 14, batch   200] loss: 1.043
+[epoch 14] train_acc=0.606
+[epoch 14] test_acc=0.615
+
+[epoch 15, batch   200] loss: 1.023
+[epoch 15] train_acc=0.619
+[epoch 15] test_acc=0.671
+
+[epoch 16, batch   200] loss: 1.004
+[epoch 16] train_acc=0.626
+[epoch 16] test_acc=0.655
+
+[epoch 17, batch   200] loss: 0.995
+[epoch 17] train_acc=0.626
+[epoch 17] test_acc=0.656
+
+[epoch 18, batch   200] loss: 0.969
+[epoch 18] train_acc=0.643
+[epoch 18] test_acc=0.693
+
+[epoch 19, batch   200] loss: 0.972
+[epoch 19] train_acc=0.650
+[epoch 19] test_acc=0.654
+
+[epoch 20, batch   200] loss: 0.949
+[epoch 20] train_acc=0.649
+[epoch 20] test_acc=0.661
+
+[epoch 21, batch   200] loss: 0.950
+[epoch 21] train_acc=0.649
+[epoch 21] test_acc=0.666
+
+[epoch 22, batch   200] loss: 0.950
+[epoch 22] train_acc=0.657
+[epoch 22] test_acc=0.679
+
+[epoch 23, batch   200] loss: 0.926
+[epoch 23] train_acc=0.654
+[epoch 23] test_acc=0.704
+
+[epoch 24, batch   200] loss: 0.915
+[epoch 24] train_acc=0.666
+[epoch 24] test_acc=0.687
+
+[epoch 25, batch   200] loss: 0.912
+[epoch 25] train_acc=0.664
+[epoch 25] test_acc=0.699
+
+[epoch 26, batch   200] loss: 0.903
+[epoch 26] train_acc=0.668
+[epoch 26] test_acc=0.695
+
+[epoch 27, batch   200] loss: 0.897
+[epoch 27] train_acc=0.676
+[epoch 27] test_acc=0.691
+
+[epoch 28, batch   200] loss: 0.915
+[epoch 28] train_acc=0.668
+[epoch 28] test_acc=0.697
+
+[epoch 29, batch   200] loss: 0.903
+[epoch 29] train_acc=0.675
+[epoch 29] test_acc=0.698
+
+[epoch 30, batch   200] loss: 0.901
+[epoch 30] train_acc=0.667
+[epoch 30] test_acc=0.711
+
+
+ 
+ 
+Test fold 7: accuracy=0.7112 | time=189.53s | saved=models/model_testfold_7.pt
+ 
+ 
+
+Fold 8: train mean=-13.4106, std=32.2724
+class counts: [900, 399, 900, 900, 900, 912, 344, 922, 849, 900]
+[epoch 1, batch   200] loss: 1.932
+[epoch 1] train_acc=0.305
+[epoch 1] test_acc=0.248
+
+[epoch 2, batch   200] loss: 1.602
+[epoch 2] train_acc=0.417
+[epoch 2] test_acc=0.458
+
+[epoch 3, batch   200] loss: 1.474
+[epoch 3] train_acc=0.467
+[epoch 3] test_acc=0.531
+
+[epoch 4, batch   200] loss: 1.354
+[epoch 4] train_acc=0.507
+[epoch 4] test_acc=0.476
+
+[epoch 5, batch   200] loss: 1.294
+[epoch 5] train_acc=0.535
+[epoch 5] test_acc=0.527
+
+[epoch 6, batch   200] loss: 1.223
+[epoch 6] train_acc=0.558
+[epoch 6] test_acc=0.511
+
+[epoch 7, batch   200] loss: 1.195
+[epoch 7] train_acc=0.564
+[epoch 7] test_acc=0.496
+
+[epoch 8, batch   200] loss: 1.132
+[epoch 8] train_acc=0.590
+[epoch 8] test_acc=0.416
+
+[epoch 9, batch   200] loss: 1.116
+[epoch 9] train_acc=0.594
+[epoch 9] test_acc=0.517
+
+[epoch 10, batch   200] loss: 1.083
+[epoch 10] train_acc=0.605
+[epoch 10] test_acc=0.537
+
+[epoch 11, batch   200] loss: 1.034
+[epoch 11] train_acc=0.619
+[epoch 11] test_acc=0.438
+
+[epoch 12, batch   200] loss: 1.016
+[epoch 12] train_acc=0.629
+[epoch 12] test_acc=0.488
+
+[epoch 13, batch   200] loss: 1.016
+[epoch 13] train_acc=0.627
+[epoch 13] test_acc=0.553
+
+[epoch 14, batch   200] loss: 1.002
+[epoch 14] train_acc=0.638
+[epoch 14] test_acc=0.547
+
+[epoch 15, batch   200] loss: 0.995
+[epoch 15] train_acc=0.642
+[epoch 15] test_acc=0.597
+
+[epoch 16, batch   200] loss: 0.952
+[epoch 16] train_acc=0.650
+[epoch 16] test_acc=0.540
+
+[epoch 17, batch   200] loss: 0.946
+[epoch 17] train_acc=0.653
+[epoch 17] test_acc=0.542
+
+[epoch 18, batch   200] loss: 0.952
+[epoch 18] train_acc=0.658
+[epoch 18] test_acc=0.656
+
+[epoch 19, batch   200] loss: 0.929
+[epoch 19] train_acc=0.666
+[epoch 19] test_acc=0.640
+
+[epoch 20, batch   200] loss: 0.916
+[epoch 20] train_acc=0.673
+[epoch 20] test_acc=0.632
+
+[epoch 21, batch   200] loss: 0.903
+[epoch 21] train_acc=0.676
+[epoch 21] test_acc=0.599
+
+[epoch 22, batch   200] loss: 0.891
+[epoch 22] train_acc=0.675
+[epoch 22] test_acc=0.592
+
+[epoch 23, batch   200] loss: 0.883
+[epoch 23] train_acc=0.684
+[epoch 23] test_acc=0.623
+
+[epoch 24, batch   200] loss: 0.882
+[epoch 24] train_acc=0.677
+[epoch 24] test_acc=0.608
+
+[epoch 25, batch   200] loss: 0.855
+[epoch 25] train_acc=0.686
+[epoch 25] test_acc=0.586
+
+[epoch 26, batch   200] loss: 0.875
+[epoch 26] train_acc=0.682
+[epoch 26] test_acc=0.665
+
+[epoch 27, batch   200] loss: 0.867
+[epoch 27] train_acc=0.686
+[epoch 27] test_acc=0.645
+
+[epoch 28, batch   200] loss: 0.873
+[epoch 28] train_acc=0.688
+[epoch 28] test_acc=0.627
+
+[epoch 29, batch   200] loss: 0.863
+[epoch 29] train_acc=0.683
+[epoch 29] test_acc=0.630
+
+[epoch 30, batch   200] loss: 0.875
+[epoch 30] train_acc=0.685
+[epoch 30] test_acc=0.625
+
+
+ 
+ 
+Test fold 8: accuracy=0.6253 | time=252.61s | saved=models/model_testfold_8.pt
+ 
+ 
+
+Fold 9: train mean=-13.4491, std=32.4361
+class counts: [900, 397, 900, 900, 900, 911, 343, 918, 847, 900]
+[epoch 1, batch   200] loss: 1.948
+[epoch 1] train_acc=0.281
+[epoch 1] test_acc=0.325
+
+[epoch 2, batch   200] loss: 1.614
+[epoch 2] train_acc=0.400
+[epoch 2] test_acc=0.464
+
+[epoch 3, batch   200] loss: 1.443
+[epoch 3] train_acc=0.460
+[epoch 3] test_acc=0.501
+
+[epoch 4, batch   200] loss: 1.341
+[epoch 4] train_acc=0.510
+[epoch 4] test_acc=0.607
+
+[epoch 5, batch   200] loss: 1.285
+[epoch 5] train_acc=0.525
+[epoch 5] test_acc=0.588
+
+[epoch 6, batch   200] loss: 1.219
+[epoch 6] train_acc=0.553
+[epoch 6] test_acc=0.701
+
+[epoch 7, batch   200] loss: 1.182
+[epoch 7] train_acc=0.574
+[epoch 7] test_acc=0.642
+
+[epoch 8, batch   200] loss: 1.152
+[epoch 8] train_acc=0.572
+[epoch 8] test_acc=0.555
+
+[epoch 9, batch   200] loss: 1.107
+[epoch 9] train_acc=0.591
+[epoch 9] test_acc=0.733
+
+[epoch 10, batch   200] loss: 1.059
+[epoch 10] train_acc=0.611
+[epoch 10] test_acc=0.697
+
+[epoch 11, batch   200] loss: 1.059
+[epoch 11] train_acc=0.612
+[epoch 11] test_acc=0.734
+
+[epoch 12, batch   200] loss: 1.045
+[epoch 12] train_acc=0.624
+[epoch 12] test_acc=0.701
+
+[epoch 13, batch   200] loss: 1.001
+[epoch 13] train_acc=0.635
+[epoch 13] test_acc=0.696
+
+[epoch 14, batch   200] loss: 0.976
+[epoch 14] train_acc=0.639
+[epoch 14] test_acc=0.740
+
+[epoch 15, batch   200] loss: 0.979
+[epoch 15] train_acc=0.637
+[epoch 15] test_acc=0.672
+
+[epoch 16, batch   200] loss: 0.952
+[epoch 16] train_acc=0.646
+[epoch 16] test_acc=0.712
+
+[epoch 17, batch   200] loss: 0.938
+[epoch 17] train_acc=0.663
+[epoch 17] test_acc=0.725
+
+[epoch 18, batch   200] loss: 0.946
+[epoch 18] train_acc=0.649
+[epoch 18] test_acc=0.663
+
+[epoch 19, batch   200] loss: 0.920
+[epoch 19] train_acc=0.660
+[epoch 19] test_acc=0.710
+
+[epoch 20, batch   200] loss: 0.922
+[epoch 20] train_acc=0.668
+[epoch 20] test_acc=0.757
+
+[epoch 21, batch   200] loss: 0.899
+[epoch 21] train_acc=0.670
+[epoch 21] test_acc=0.750
+
+[epoch 22, batch   200] loss: 0.894
+[epoch 22] train_acc=0.673
+[epoch 22] test_acc=0.744
+
+[epoch 23, batch   200] loss: 0.902
+[epoch 23] train_acc=0.679
+[epoch 23] test_acc=0.773
+
+[epoch 24, batch   200] loss: 0.880
+[epoch 24] train_acc=0.677
+[epoch 24] test_acc=0.738
+
+[epoch 25, batch   200] loss: 0.873
+[epoch 25] train_acc=0.684
+[epoch 25] test_acc=0.755
+
+[epoch 26, batch   200] loss: 0.867
+[epoch 26] train_acc=0.677
+[epoch 26] test_acc=0.729
+
+[epoch 27, batch   200] loss: 0.880
+[epoch 27] train_acc=0.687
+[epoch 27] test_acc=0.752
+
+[epoch 28, batch   200] loss: 0.857
+[epoch 28] train_acc=0.690
+[epoch 28] test_acc=0.748
+
+[epoch 29, batch   200] loss: 0.843
+[epoch 29] train_acc=0.693
+[epoch 29] test_acc=0.762
+
+[epoch 30, batch   200] loss: 0.874
+[epoch 30] train_acc=0.682
+[epoch 30] test_acc=0.762
+
+
+ 
+ 
+Test fold 9: accuracy=0.7623 | time=216.04s | saved=models/model_testfold_9.pt
+ 
+ 
+
+Fold 10: train mean=-13.5739, std=32.4413
+class counts: [900, 396, 900, 900, 900, 907, 342, 904, 846, 900]
+[epoch 1, batch   200] loss: 1.916
+[epoch 1] train_acc=0.291
+[epoch 1] test_acc=0.515
+
+[epoch 2, batch   200] loss: 1.606
+[epoch 2] train_acc=0.403
+[epoch 2] test_acc=0.405
+
+[epoch 3, batch   200] loss: 1.436
+[epoch 3] train_acc=0.466
+[epoch 3] test_acc=0.526
+
+[epoch 4, batch   200] loss: 1.335
+[epoch 4] train_acc=0.513
+[epoch 4] test_acc=0.522
+
+[epoch 5, batch   200] loss: 1.279
+[epoch 5] train_acc=0.531
+[epoch 5] test_acc=0.453
+
+[epoch 6, batch   200] loss: 1.240
+[epoch 6] train_acc=0.546
+[epoch 6] test_acc=0.595
+
+[epoch 7, batch   200] loss: 1.160
+[epoch 7] train_acc=0.573
+[epoch 7] test_acc=0.588
+
+[epoch 8, batch   200] loss: 1.128
+[epoch 8] train_acc=0.588
+[epoch 8] test_acc=0.533
+
+[epoch 9, batch   200] loss: 1.125
+[epoch 9] train_acc=0.590
+[epoch 9] test_acc=0.590
+
+[epoch 10, batch   200] loss: 1.072
+[epoch 10] train_acc=0.609
+[epoch 10] test_acc=0.648
+
+[epoch 11, batch   200] loss: 1.055
+[epoch 11] train_acc=0.607
+[epoch 11] test_acc=0.677
+
+[epoch 12, batch   200] loss: 1.026
+[epoch 12] train_acc=0.622
+[epoch 12] test_acc=0.659
+
+[epoch 13, batch   200] loss: 1.002
+[epoch 13] train_acc=0.627
+[epoch 13] test_acc=0.593
+
+[epoch 14, batch   200] loss: 0.981
+[epoch 14] train_acc=0.633
+[epoch 14] test_acc=0.649
+
+[epoch 15, batch   200] loss: 0.985
+[epoch 15] train_acc=0.640
+[epoch 15] test_acc=0.634
+
+[epoch 16, batch   200] loss: 0.956
+[epoch 16] train_acc=0.645
+[epoch 16] test_acc=0.687
+
+[epoch 17, batch   200] loss: 0.935
+[epoch 17] train_acc=0.657
+[epoch 17] test_acc=0.642
+
+[epoch 18, batch   200] loss: 0.910
+[epoch 18] train_acc=0.672
+[epoch 18] test_acc=0.686
+
+[epoch 19, batch   200] loss: 0.919
+[epoch 19] train_acc=0.664
+[epoch 19] test_acc=0.701
+
+[epoch 20, batch   200] loss: 0.931
+[epoch 20] train_acc=0.664
+[epoch 20] test_acc=0.639
+
+[epoch 21, batch   200] loss: 0.896
+[epoch 21] train_acc=0.676
+[epoch 21] test_acc=0.724
+
+[epoch 22, batch   200] loss: 0.897
+[epoch 22] train_acc=0.673
+[epoch 22] test_acc=0.685
+
+[epoch 23, batch   200] loss: 0.891
+[epoch 23] train_acc=0.682
+[epoch 23] test_acc=0.724
+
+[epoch 24, batch   200] loss: 0.864
+[epoch 24] train_acc=0.682
+[epoch 24] test_acc=0.713
+
+[epoch 25, batch   200] loss: 0.872
+[epoch 25] train_acc=0.684
+[epoch 25] test_acc=0.724
+
+[epoch 26, batch   200] loss: 0.846
+[epoch 26] train_acc=0.689
+[epoch 26] test_acc=0.725
+
+[epoch 27, batch   200] loss: 0.869
+[epoch 27] train_acc=0.687
+[epoch 27] test_acc=0.712
+
+[epoch 28, batch   200] loss: 0.867
+[epoch 28] train_acc=0.680
+[epoch 28] test_acc=0.717
+
+[epoch 29, batch   200] loss: 0.837
+[epoch 29] train_acc=0.691
+[epoch 29] test_acc=0.719
+
+[epoch 30, batch   200] loss: 0.865
+[epoch 30] train_acc=0.685
+[epoch 30] test_acc=0.719
+
+
+ 
+ 
+Test fold 10: accuracy=0.7192 | time=493.55s | saved=models/model_testfold_10.pt
+ 
+ 
+
+Average Cross Validation accuracy: 0.6917

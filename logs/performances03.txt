@@ -1,0 +1,1547 @@
+============================================================
+Run started at: 2026-02-11 13:32:04.915672
+Logging to: logs\performances03.txt
+============================================================
+Device: cuda:0
+Fold 1: train mean=-16.7299, std=31.4571
+class counts: [900, 393, 900, 900, 900, 904, 339, 880, 843, 900]
+[epoch 1, batch   200] loss: 1.896
+[epoch 1] train_acc=0.303
+[epoch 1] test_acc=0.247
+
+[epoch 2, batch   200] loss: 1.614
+[epoch 2] train_acc=0.394
+[epoch 2] test_acc=0.442
+
+[epoch 3, batch   200] loss: 1.508
+[epoch 3] train_acc=0.438
+[epoch 3] test_acc=0.463
+
+[epoch 4, batch   200] loss: 1.431
+[epoch 4] train_acc=0.463
+[epoch 4] test_acc=0.477
+
+[epoch 5, batch   200] loss: 1.352
+[epoch 5] train_acc=0.496
+[epoch 5] test_acc=0.530
+
+[epoch 6, batch   200] loss: 1.298
+[epoch 6] train_acc=0.522
+[epoch 6] test_acc=0.455
+
+[epoch 7, batch   200] loss: 1.275
+[epoch 7] train_acc=0.523
+[epoch 7] test_acc=0.598
+
+[epoch 8, batch   200] loss: 1.244
+[epoch 8] train_acc=0.540
+[epoch 8] test_acc=0.554
+
+[epoch 9, batch   200] loss: 1.186
+[epoch 9] train_acc=0.555
+[epoch 9] test_acc=0.603
+
+[epoch 10, batch   200] loss: 1.158
+[epoch 10] train_acc=0.565
+[epoch 10] test_acc=0.586
+
+[epoch 11, batch   200] loss: 1.154
+[epoch 11] train_acc=0.567
+[epoch 11] test_acc=0.640
+
+[epoch 12, batch   200] loss: 1.118
+[epoch 12] train_acc=0.589
+[epoch 12] test_acc=0.570
+
+[epoch 13, batch   200] loss: 1.079
+[epoch 13] train_acc=0.595
+[epoch 13] test_acc=0.561
+
+[epoch 14, batch   200] loss: 1.090
+[epoch 14] train_acc=0.596
+[epoch 14] test_acc=0.675
+
+[epoch 15, batch   200] loss: 1.072
+[epoch 15] train_acc=0.602
+[epoch 15] test_acc=0.622
+
+[epoch 16, batch   200] loss: 1.052
+[epoch 16] train_acc=0.610
+[epoch 16] test_acc=0.609
+
+[epoch 17, batch   200] loss: 1.038
+[epoch 17] train_acc=0.613
+[epoch 17] test_acc=0.656
+
+[epoch 18, batch   200] loss: 1.018
+[epoch 18] train_acc=0.622
+[epoch 18] test_acc=0.644
+
+[epoch 19, batch   200] loss: 1.005
+[epoch 19] train_acc=0.627
+[epoch 19] test_acc=0.661
+
+[epoch 20, batch   200] loss: 1.001
+[epoch 20] train_acc=0.623
+[epoch 20] test_acc=0.644
+
+[epoch 21, batch   200] loss: 0.997
+[epoch 21] train_acc=0.635
+[epoch 21] test_acc=0.676
+
+[epoch 22, batch   200] loss: 0.975
+[epoch 22] train_acc=0.642
+[epoch 22] test_acc=0.691
+
+[epoch 23, batch   200] loss: 0.957
+[epoch 23] train_acc=0.646
+[epoch 23] test_acc=0.675
+
+[epoch 24, batch   200] loss: 0.938
+[epoch 24] train_acc=0.644
+[epoch 24] test_acc=0.676
+
+[epoch 25, batch   200] loss: 0.951
+[epoch 25] train_acc=0.641
+[epoch 25] test_acc=0.714
+
+[epoch 26, batch   200] loss: 0.953
+[epoch 26] train_acc=0.642
+[epoch 26] test_acc=0.700
+
+[epoch 27, batch   200] loss: 0.933
+[epoch 27] train_acc=0.646
+[epoch 27] test_acc=0.684
+
+[epoch 28, batch   200] loss: 0.944
+[epoch 28] train_acc=0.654
+[epoch 28] test_acc=0.686
+
+[epoch 29, batch   200] loss: 0.941
+[epoch 29] train_acc=0.654
+[epoch 29] test_acc=0.701
+
+[epoch 30, batch   200] loss: 0.922
+[epoch 30] train_acc=0.653
+[epoch 30] test_acc=0.702
+
+
+Confusion matrix (rows=true, cols=pred):
+                air_co car_ho childr dog_ba drilli engine gun_sh jackha siren  street
+air_conditione |     48      0      3     11      0     10      0      2     26      0
+car_horn       |      0     36      0      0      0      0      0      0      0      0
+children_playi |      3      0     80      4      0      0      0      0      8      5
+dog_bark       |      2      1     11     72      0      1     10      2      0      1
+drilling       |     16      2     11      1     63      1      3      0      3      0
+engine_idling  |      2      0      0      0      0     65      0      8     21      0
+gun_shot       |      0      0      0      0      1      0     34      0      0      0
+jackhammer     |      0      0      0      0     29      4      0     87      0      0
+siren          |      9      0      3      2      1      1      0      0     64      6
+street_music   |      9     11      8      0      0      3      1      0      4     64
+
+Per-class recall:
+air_conditioner : 0.480 (48/100)
+car_horn        : 1.000 (36/36)
+children_playing: 0.800 (80/100)
+dog_bark        : 0.720 (72/100)
+drilling        : 0.630 (63/100)
+engine_idling   : 0.677 (65/96)
+gun_shot        : 0.971 (34/35)
+jackhammer      : 0.725 (87/120)
+siren           : 0.744 (64/86)
+street_music    : 0.640 (64/100)
+
+ 
+ 
+Test fold 1: accuracy=0.7022 | time=250.52s | saved=models/model_testfold_1.pt
+ 
+ 
+
+Fold 2: train mean=-16.5803, std=31.2969
+class counts: [900, 387, 900, 900, 900, 900, 339, 880, 838, 900]
+[epoch 1, batch   200] loss: 1.957
+[epoch 1] train_acc=0.270
+[epoch 1] test_acc=0.320
+
+[epoch 2, batch   200] loss: 1.648
+[epoch 2] train_acc=0.385
+[epoch 2] test_acc=0.416
+
+[epoch 3, batch   200] loss: 1.485
+[epoch 3] train_acc=0.453
+[epoch 3] test_acc=0.412
+
+[epoch 4, batch   200] loss: 1.399
+[epoch 4] train_acc=0.488
+[epoch 4] test_acc=0.511
+
+[epoch 5, batch   200] loss: 1.317
+[epoch 5] train_acc=0.517
+[epoch 5] test_acc=0.474
+
+[epoch 6, batch   200] loss: 1.269
+[epoch 6] train_acc=0.526
+[epoch 6] test_acc=0.474
+
+[epoch 7, batch   200] loss: 1.205
+[epoch 7] train_acc=0.550
+[epoch 7] test_acc=0.449
+
+[epoch 8, batch   200] loss: 1.180
+[epoch 8] train_acc=0.564
+[epoch 8] test_acc=0.559
+
+[epoch 9, batch   200] loss: 1.159
+[epoch 9] train_acc=0.576
+[epoch 9] test_acc=0.486
+
+[epoch 10, batch   200] loss: 1.139
+[epoch 10] train_acc=0.575
+[epoch 10] test_acc=0.605
+
+[epoch 11, batch   200] loss: 1.097
+[epoch 11] train_acc=0.591
+[epoch 11] test_acc=0.602
+
+[epoch 12, batch   200] loss: 1.091
+[epoch 12] train_acc=0.600
+[epoch 12] test_acc=0.600
+
+[epoch 13, batch   200] loss: 1.073
+[epoch 13] train_acc=0.602
+[epoch 13] test_acc=0.537
+
+[epoch 14, batch   200] loss: 1.040
+[epoch 14] train_acc=0.615
+[epoch 14] test_acc=0.648
+
+[epoch 15, batch   200] loss: 1.023
+[epoch 15] train_acc=0.618
+[epoch 15] test_acc=0.562
+
+[epoch 16, batch   200] loss: 1.019
+[epoch 16] train_acc=0.619
+[epoch 16] test_acc=0.592
+
+[epoch 17, batch   200] loss: 1.014
+[epoch 17] train_acc=0.627
+[epoch 17] test_acc=0.586
+
+[epoch 18, batch   200] loss: 0.990
+[epoch 18] train_acc=0.633
+[epoch 18] test_acc=0.635
+
+[epoch 19, batch   200] loss: 0.980
+[epoch 19] train_acc=0.634
+[epoch 19] test_acc=0.620
+
+[epoch 20, batch   200] loss: 0.968
+[epoch 20] train_acc=0.641
+[epoch 20] test_acc=0.640
+
+[epoch 21, batch   200] loss: 0.952
+[epoch 21] train_acc=0.649
+[epoch 21] test_acc=0.568
+
+[epoch 22, batch   200] loss: 0.947
+[epoch 22] train_acc=0.652
+[epoch 22] test_acc=0.624
+
+[epoch 23, batch   200] loss: 0.949
+[epoch 23] train_acc=0.647
+[epoch 23] test_acc=0.619
+
+[epoch 24, batch   200] loss: 0.934
+[epoch 24] train_acc=0.653
+[epoch 24] test_acc=0.624
+
+[epoch 25, batch   200] loss: 0.909
+[epoch 25] train_acc=0.664
+[epoch 25] test_acc=0.644
+
+[epoch 26, batch   200] loss: 0.934
+[epoch 26] train_acc=0.657
+[epoch 26] test_acc=0.633
+
+[epoch 27, batch   200] loss: 0.923
+[epoch 27] train_acc=0.661
+[epoch 27] test_acc=0.618
+
+[epoch 28, batch   200] loss: 0.906
+[epoch 28] train_acc=0.662
+[epoch 28] test_acc=0.627
+
+[epoch 29, batch   200] loss: 0.922
+[epoch 29] train_acc=0.662
+[epoch 29] test_acc=0.622
+
+[epoch 30, batch   200] loss: 0.916
+[epoch 30] train_acc=0.655
+[epoch 30] test_acc=0.626
+
+
+Confusion matrix (rows=true, cols=pred):
+                air_co car_ho childr dog_ba drilli engine gun_sh jackha siren  street
+air_conditione |     38      0      0      0      1     33      0     25      0      3
+car_horn       |      0     33      0      2      0      0      1      0      0      6
+children_playi |      0      0     93      6      0      0      0      0      0      1
+dog_bark       |      0      9     14     74      2      0      1      0      0      0
+drilling       |      7      0      0     18     75      0      0      0      0      0
+engine_idling  |     35      0      4      0      0     54      0      1      0      6
+gun_shot       |      0      0      0      0      0      0     35      0      0      0
+jackhammer     |     35      4      0      0      8     42      0     27      4      0
+siren          |      5     13     26      0      0      0      0      0     46      1
+street_music   |      1      4      6      3      3      0      0      0      2     81
+
+Per-class recall:
+air_conditioner : 0.380 (38/100)
+car_horn        : 0.786 (33/42)
+children_playing: 0.930 (93/100)
+dog_bark        : 0.740 (74/100)
+drilling        : 0.750 (75/100)
+engine_idling   : 0.540 (54/100)
+gun_shot        : 1.000 (35/35)
+jackhammer      : 0.225 (27/120)
+siren           : 0.505 (46/91)
+street_music    : 0.810 (81/100)
+
+ 
+ 
+Test fold 2: accuracy=0.6261 | time=279.81s | saved=models/model_testfold_2.pt
+ 
+ 
+
+Fold 3: train mean=-17.2662, std=31.7007
+class counts: [900, 386, 900, 900, 900, 893, 338, 880, 810, 900]
+[epoch 1, batch   200] loss: 1.922
+[epoch 1] train_acc=0.275
+[epoch 1] test_acc=0.243
+
+[epoch 2, batch   200] loss: 1.632
+[epoch 2] train_acc=0.381
+[epoch 2] test_acc=0.345
+
+[epoch 3, batch   200] loss: 1.488
+[epoch 3] train_acc=0.436
+[epoch 3] test_acc=0.444
+
+[epoch 4, batch   200] loss: 1.392
+[epoch 4] train_acc=0.481
+[epoch 4] test_acc=0.305
+
+[epoch 5, batch   200] loss: 1.333
+[epoch 5] train_acc=0.506
+[epoch 5] test_acc=0.450
+
+[epoch 6, batch   200] loss: 1.278
+[epoch 6] train_acc=0.528
+[epoch 6] test_acc=0.461
+
+[epoch 7, batch   200] loss: 1.218
+[epoch 7] train_acc=0.547
+[epoch 7] test_acc=0.455
+
+[epoch 8, batch   200] loss: 1.172
+[epoch 8] train_acc=0.571
+[epoch 8] test_acc=0.454
+
+[epoch 9, batch   200] loss: 1.134
+[epoch 9] train_acc=0.587
+[epoch 9] test_acc=0.394
+
+[epoch 10, batch   200] loss: 1.135
+[epoch 10] train_acc=0.581
+[epoch 10] test_acc=0.445
+
+[epoch 11, batch   200] loss: 1.084
+[epoch 11] train_acc=0.599
+[epoch 11] test_acc=0.533
+
+[epoch 12, batch   200] loss: 1.086
+[epoch 12] train_acc=0.598
+[epoch 12] test_acc=0.549
+
+[epoch 13, batch   200] loss: 1.076
+[epoch 13] train_acc=0.614
+[epoch 13] test_acc=0.496
+
+[epoch 14, batch   200] loss: 1.063
+[epoch 14] train_acc=0.607
+[epoch 14] test_acc=0.544
+
+[epoch 15, batch   200] loss: 1.036
+[epoch 15] train_acc=0.618
+[epoch 15] test_acc=0.520
+
+[epoch 16, batch   200] loss: 1.024
+[epoch 16] train_acc=0.624
+[epoch 16] test_acc=0.555
+
+[epoch 17, batch   200] loss: 0.986
+[epoch 17] train_acc=0.629
+[epoch 17] test_acc=0.494
+
+[epoch 18, batch   200] loss: 1.004
+[epoch 18] train_acc=0.630
+[epoch 18] test_acc=0.606
+
+[epoch 19, batch   200] loss: 0.973
+[epoch 19] train_acc=0.640
+[epoch 19] test_acc=0.457
+
+[epoch 20, batch   200] loss: 0.975
+[epoch 20] train_acc=0.645
+[epoch 20] test_acc=0.519
+
+[epoch 21, batch   200] loss: 0.954
+[epoch 21] train_acc=0.650
+[epoch 21] test_acc=0.520
+
+[epoch 22, batch   200] loss: 0.956
+[epoch 22] train_acc=0.648
+[epoch 22] test_acc=0.517
+
+[epoch 23, batch   200] loss: 0.946
+[epoch 23] train_acc=0.646
+[epoch 23] test_acc=0.557
+
+[epoch 24, batch   200] loss: 0.926
+[epoch 24] train_acc=0.658
+[epoch 24] test_acc=0.568
+
+[epoch 25, batch   200] loss: 0.927
+[epoch 25] train_acc=0.660
+[epoch 25] test_acc=0.561
+
+[epoch 26, batch   200] loss: 0.932
+[epoch 26] train_acc=0.665
+[epoch 26] test_acc=0.589
+
+[epoch 27, batch   200] loss: 0.932
+[epoch 27] train_acc=0.665
+[epoch 27] test_acc=0.573
+
+[epoch 28, batch   200] loss: 0.934
+[epoch 28] train_acc=0.655
+[epoch 28] test_acc=0.561
+
+[epoch 29, batch   200] loss: 0.905
+[epoch 29] train_acc=0.663
+[epoch 29] test_acc=0.572
+
+[epoch 30, batch   200] loss: 0.903
+[epoch 30] train_acc=0.660
+[epoch 30] test_acc=0.566
+
+
+Confusion matrix (rows=true, cols=pred):
+                air_co car_ho childr dog_ba drilli engine gun_sh jackha siren  street
+air_conditione |     41      0      1      0      6     28      0      5      3     16
+car_horn       |      0     43      0      0      0      0      0      0      0      0
+children_playi |      5      0     84      6      0      0      0      0      2      3
+dog_bark       |      5      5     18     66      0      1      2      0      2      1
+drilling       |     19      0      0      1     71      8      0      0      0      1
+engine_idling  |      5      1      0      0      3     42      1     55      0      0
+gun_shot       |      0      0      0      0      0      0     36      0      0      0
+jackhammer     |      3      0      0      2     62      8      7     38      0      0
+siren          |     27     12     18      0      0     21      0      0     33      8
+street_music   |      8      6     11      0      2      0      0      0      3     70
+
+Per-class recall:
+air_conditioner : 0.410 (41/100)
+car_horn        : 1.000 (43/43)
+children_playing: 0.840 (84/100)
+dog_bark        : 0.660 (66/100)
+drilling        : 0.710 (71/100)
+engine_idling   : 0.393 (42/107)
+gun_shot        : 1.000 (36/36)
+jackhammer      : 0.317 (38/120)
+siren           : 0.277 (33/119)
+street_music    : 0.700 (70/100)
+
+ 
+ 
+Test fold 3: accuracy=0.5665 | time=807.63s | saved=models/model_testfold_3.pt
+ 
+ 
+
+Fold 4: train mean=-16.7483, std=31.3579
+class counts: [900, 370, 900, 900, 900, 893, 336, 880, 763, 900]
+[epoch 1, batch   200] loss: 1.889
+[epoch 1] train_acc=0.296
+[epoch 1] test_acc=0.321
+
+[epoch 2, batch   200] loss: 1.591
+[epoch 2] train_acc=0.408
+[epoch 2] test_acc=0.398
+
+[epoch 3, batch   200] loss: 1.462
+[epoch 3] train_acc=0.452
+[epoch 3] test_acc=0.218
+
+[epoch 4, batch   200] loss: 1.388
+[epoch 4] train_acc=0.483
+[epoch 4] test_acc=0.500
+
+[epoch 5, batch   200] loss: 1.325
+[epoch 5] train_acc=0.508
+[epoch 5] test_acc=0.519
+
+[epoch 6, batch   200] loss: 1.260
+[epoch 6] train_acc=0.530
+[epoch 6] test_acc=0.499
+
+[epoch 7, batch   200] loss: 1.242
+[epoch 7] train_acc=0.540
+[epoch 7] test_acc=0.491
+
+[epoch 8, batch   200] loss: 1.159
+[epoch 8] train_acc=0.576
+[epoch 8] test_acc=0.494
+
+[epoch 9, batch   200] loss: 1.132
+[epoch 9] train_acc=0.574
+[epoch 9] test_acc=0.503
+
+[epoch 10, batch   200] loss: 1.145
+[epoch 10] train_acc=0.579
+[epoch 10] test_acc=0.446
+
+[epoch 11, batch   200] loss: 1.105
+[epoch 11] train_acc=0.583
+[epoch 11] test_acc=0.529
+
+[epoch 12, batch   200] loss: 1.097
+[epoch 12] train_acc=0.593
+[epoch 12] test_acc=0.607
+
+[epoch 13, batch   200] loss: 1.050
+[epoch 13] train_acc=0.608
+[epoch 13] test_acc=0.522
+
+[epoch 14, batch   200] loss: 1.045
+[epoch 14] train_acc=0.602
+[epoch 14] test_acc=0.576
+
+[epoch 15, batch   200] loss: 1.020
+[epoch 15] train_acc=0.616
+[epoch 15] test_acc=0.497
+
+[epoch 16, batch   200] loss: 0.987
+[epoch 16] train_acc=0.620
+[epoch 16] test_acc=0.582
+
+[epoch 17, batch   200] loss: 0.994
+[epoch 17] train_acc=0.631
+[epoch 17] test_acc=0.577
+
+[epoch 18, batch   200] loss: 0.981
+[epoch 18] train_acc=0.632
+[epoch 18] test_acc=0.541
+
+[epoch 19, batch   200] loss: 0.966
+[epoch 19] train_acc=0.639
+[epoch 19] test_acc=0.638
+
+[epoch 20, batch   200] loss: 0.954
+[epoch 20] train_acc=0.644
+[epoch 20] test_acc=0.634
+
+[epoch 21, batch   200] loss: 0.960
+[epoch 21] train_acc=0.645
+[epoch 21] test_acc=0.687
+
+[epoch 22, batch   200] loss: 0.941
+[epoch 22] train_acc=0.644
+[epoch 22] test_acc=0.621
+
+[epoch 23, batch   200] loss: 0.930
+[epoch 23] train_acc=0.650
+[epoch 23] test_acc=0.654
+
+[epoch 24, batch   200] loss: 0.935
+[epoch 24] train_acc=0.656
+[epoch 24] test_acc=0.687
+
+[epoch 25, batch   200] loss: 0.939
+[epoch 25] train_acc=0.651
+[epoch 25] test_acc=0.661
+
+[epoch 26, batch   200] loss: 0.926
+[epoch 26] train_acc=0.650
+[epoch 26] test_acc=0.691
+
+[epoch 27, batch   200] loss: 0.911
+[epoch 27] train_acc=0.656
+[epoch 27] test_acc=0.683
+
+[epoch 28, batch   200] loss: 0.905
+[epoch 28] train_acc=0.661
+[epoch 28] test_acc=0.683
+
+[epoch 29, batch   200] loss: 0.913
+[epoch 29] train_acc=0.661
+[epoch 29] test_acc=0.682
+
+[epoch 30, batch   200] loss: 0.908
+[epoch 30] train_acc=0.656
+[epoch 30] test_acc=0.684
+
+
+Confusion matrix (rows=true, cols=pred):
+                air_co car_ho childr dog_ba drilli engine gun_sh jackha siren  street
+air_conditione |     43      0      0      0      6     34      0     15      2      0
+car_horn       |      1     36      0      0      4      0      0     13      2      3
+children_playi |      2      0     78     16      0      0      0      0      3      1
+dog_bark       |      1      1     10     73      0      9      2      0      4      0
+drilling       |      9      1      0      1     81      0      0      8      0      0
+engine_idling  |      5      0      0      0      0     94      1      5      2      0
+gun_shot       |      0      1      0      0      0      0     37      0      0      0
+jackhammer     |      9      3      0      0      6      8      2     92      0      0
+siren          |      0      1     50      1      0     11      6      0     88      9
+street_music   |      6      0     26      3      0      4      0      0      6     55
+
+Per-class recall:
+air_conditioner : 0.430 (43/100)
+car_horn        : 0.610 (36/59)
+children_playing: 0.780 (78/100)
+dog_bark        : 0.730 (73/100)
+drilling        : 0.810 (81/100)
+engine_idling   : 0.879 (94/107)
+gun_shot        : 0.974 (37/38)
+jackhammer      : 0.767 (92/120)
+siren           : 0.530 (88/166)
+street_music    : 0.550 (55/100)
+
+ 
+ 
+Test fold 4: accuracy=0.6838 | time=2306.56s | saved=models/model_testfold_4.pt
+ 
+ 
+
+Fold 5: train mean=-16.8266, std=31.2508
+class counts: [900, 331, 900, 900, 900, 893, 334, 880, 858, 900]
+[epoch 1, batch   200] loss: 1.956
+[epoch 1] train_acc=0.267
+[epoch 1] test_acc=0.247
+
+[epoch 2, batch   200] loss: 1.647
+[epoch 2] train_acc=0.386
+[epoch 2] test_acc=0.328
+
+[epoch 3, batch   200] loss: 1.494
+[epoch 3] train_acc=0.448
+[epoch 3] test_acc=0.480
+
+[epoch 4, batch   200] loss: 1.407
+[epoch 4] train_acc=0.478
+[epoch 4] test_acc=0.459
+
+[epoch 5, batch   200] loss: 1.327
+[epoch 5] train_acc=0.510
+[epoch 5] test_acc=0.462
+
+[epoch 6, batch   200] loss: 1.275
+[epoch 6] train_acc=0.525
+[epoch 6] test_acc=0.578
+
+[epoch 7, batch   200] loss: 1.246
+[epoch 7] train_acc=0.539
+[epoch 7] test_acc=0.490
+
+[epoch 8, batch   200] loss: 1.210
+[epoch 8] train_acc=0.554
+[epoch 8] test_acc=0.559
+
+[epoch 9, batch   200] loss: 1.177
+[epoch 9] train_acc=0.563
+[epoch 9] test_acc=0.561
+
+[epoch 10, batch   200] loss: 1.152
+[epoch 10] train_acc=0.576
+[epoch 10] test_acc=0.612
+
+[epoch 11, batch   200] loss: 1.110
+[epoch 11] train_acc=0.590
+[epoch 11] test_acc=0.650
+
+[epoch 12, batch   200] loss: 1.108
+[epoch 12] train_acc=0.588
+[epoch 12] test_acc=0.611
+
+[epoch 13, batch   200] loss: 1.073
+[epoch 13] train_acc=0.594
+[epoch 13] test_acc=0.619
+
+[epoch 14, batch   200] loss: 1.060
+[epoch 14] train_acc=0.597
+[epoch 14] test_acc=0.549
+
+[epoch 15, batch   200] loss: 1.048
+[epoch 15] train_acc=0.611
+[epoch 15] test_acc=0.616
+
+[epoch 16, batch   200] loss: 1.038
+[epoch 16] train_acc=0.614
+[epoch 16] test_acc=0.652
+
+[epoch 17, batch   200] loss: 1.026
+[epoch 17] train_acc=0.618
+[epoch 17] test_acc=0.679
+
+[epoch 18, batch   200] loss: 1.007
+[epoch 18] train_acc=0.626
+[epoch 18] test_acc=0.694
+
+[epoch 19, batch   200] loss: 0.997
+[epoch 19] train_acc=0.630
+[epoch 19] test_acc=0.691
+
+[epoch 20, batch   200] loss: 0.987
+[epoch 20] train_acc=0.635
+[epoch 20] test_acc=0.693
+
+[epoch 21, batch   200] loss: 0.975
+[epoch 21] train_acc=0.641
+[epoch 21] test_acc=0.692
+
+[epoch 22, batch   200] loss: 0.975
+[epoch 22] train_acc=0.638
+[epoch 22] test_acc=0.689
+
+[epoch 23, batch   200] loss: 0.965
+[epoch 23] train_acc=0.640
+[epoch 23] test_acc=0.715
+
+[epoch 24, batch   200] loss: 0.972
+[epoch 24] train_acc=0.648
+[epoch 24] test_acc=0.729
+
+[epoch 25, batch   200] loss: 0.949
+[epoch 25] train_acc=0.641
+[epoch 25] test_acc=0.741
+
+[epoch 26, batch   200] loss: 0.938
+[epoch 26] train_acc=0.644
+[epoch 26] test_acc=0.692
+
+[epoch 27, batch   200] loss: 0.948
+[epoch 27] train_acc=0.649
+[epoch 27] test_acc=0.716
+
+[epoch 28, batch   200] loss: 0.939
+[epoch 28] train_acc=0.651
+[epoch 28] test_acc=0.723
+
+[epoch 29, batch   200] loss: 0.934
+[epoch 29] train_acc=0.651
+[epoch 29] test_acc=0.715
+
+[epoch 30, batch   200] loss: 0.942
+[epoch 30] train_acc=0.651
+[epoch 30] test_acc=0.728
+
+
+Confusion matrix (rows=true, cols=pred):
+                air_co car_ho childr dog_ba drilli engine gun_sh jackha siren  street
+air_conditione |     25      0      0      0     25     45      0      5      0      0
+car_horn       |      0     87      0      0      2      1      0      2      0      6
+children_playi |      1      0     70      8      7      3      0      1      5      5
+dog_bark       |      8      2     17     57      1      5     10      0      0      0
+drilling       |     10      1      0      9     74      0      3      2      0      1
+engine_idling  |     24      1      0      1      0     71      2      8      0      0
+gun_shot       |      0      0      0      0      0      0     40      0      0      0
+jackhammer     |      0      0      0      0      0      0      0    120      0      0
+siren          |      3      3      1      3      0      7      1      3     50      0
+street_music   |      2      5      3      0      0      0      0      0      3     87
+
+Per-class recall:
+air_conditioner : 0.250 (25/100)
+car_horn        : 0.888 (87/98)
+children_playing: 0.700 (70/100)
+dog_bark        : 0.570 (57/100)
+drilling        : 0.740 (74/100)
+engine_idling   : 0.664 (71/107)
+gun_shot        : 1.000 (40/40)
+jackhammer      : 1.000 (120/120)
+siren           : 0.704 (50/71)
+street_music    : 0.870 (87/100)
+
+ 
+ 
+Test fold 5: accuracy=0.7276 | time=230.19s | saved=models/model_testfold_5.pt
+ 
+ 
+
+Fold 6: train mean=-16.9412, std=31.4180
+class counts: [900, 401, 900, 900, 900, 893, 328, 932, 855, 900]
+[epoch 1, batch   200] loss: 1.936
+[epoch 1] train_acc=0.302
+[epoch 1] test_acc=0.294
+
+[epoch 2, batch   200] loss: 1.639
+[epoch 2] train_acc=0.384
+[epoch 2] test_acc=0.437
+
+[epoch 3, batch   200] loss: 1.496
+[epoch 3] train_acc=0.444
+[epoch 3] test_acc=0.479
+
+[epoch 4, batch   200] loss: 1.414
+[epoch 4] train_acc=0.477
+[epoch 4] test_acc=0.532
+
+[epoch 5, batch   200] loss: 1.331
+[epoch 5] train_acc=0.513
+[epoch 5] test_acc=0.501
+
+[epoch 6, batch   200] loss: 1.294
+[epoch 6] train_acc=0.525
+[epoch 6] test_acc=0.501
+
+[epoch 7, batch   200] loss: 1.258
+[epoch 7] train_acc=0.541
+[epoch 7] test_acc=0.537
+
+[epoch 8, batch   200] loss: 1.206
+[epoch 8] train_acc=0.553
+[epoch 8] test_acc=0.582
+
+[epoch 9, batch   200] loss: 1.177
+[epoch 9] train_acc=0.572
+[epoch 9] test_acc=0.563
+
+[epoch 10, batch   200] loss: 1.136
+[epoch 10] train_acc=0.580
+[epoch 10] test_acc=0.531
+
+[epoch 11, batch   200] loss: 1.108
+[epoch 11] train_acc=0.589
+[epoch 11] test_acc=0.478
+
+[epoch 12, batch   200] loss: 1.097
+[epoch 12] train_acc=0.588
+[epoch 12] test_acc=0.458
+
+[epoch 13, batch   200] loss: 1.079
+[epoch 13] train_acc=0.598
+[epoch 13] test_acc=0.618
+
+[epoch 14, batch   200] loss: 1.024
+[epoch 14] train_acc=0.610
+[epoch 14] test_acc=0.535
+
+[epoch 15, batch   200] loss: 1.057
+[epoch 15] train_acc=0.608
+[epoch 15] test_acc=0.628
+
+[epoch 16, batch   200] loss: 1.017
+[epoch 16] train_acc=0.623
+[epoch 16] test_acc=0.592
+
+[epoch 17, batch   200] loss: 1.010
+[epoch 17] train_acc=0.621
+[epoch 17] test_acc=0.593
+
+[epoch 18, batch   200] loss: 0.986
+[epoch 18] train_acc=0.635
+[epoch 18] test_acc=0.603
+
+[epoch 19, batch   200] loss: 0.989
+[epoch 19] train_acc=0.638
+[epoch 19] test_acc=0.643
+
+[epoch 20, batch   200] loss: 0.981
+[epoch 20] train_acc=0.649
+[epoch 20] test_acc=0.639
+
+[epoch 21, batch   200] loss: 0.960
+[epoch 21] train_acc=0.646
+[epoch 21] test_acc=0.640
+
+[epoch 22, batch   200] loss: 0.976
+[epoch 22] train_acc=0.638
+[epoch 22] test_acc=0.622
+
+[epoch 23, batch   200] loss: 0.947
+[epoch 23] train_acc=0.649
+[epoch 23] test_acc=0.644
+
+[epoch 24, batch   200] loss: 0.944
+[epoch 24] train_acc=0.658
+[epoch 24] test_acc=0.638
+
+[epoch 25, batch   200] loss: 0.937
+[epoch 25] train_acc=0.650
+[epoch 25] test_acc=0.651
+
+[epoch 26, batch   200] loss: 0.930
+[epoch 26] train_acc=0.660
+[epoch 26] test_acc=0.651
+
+[epoch 27, batch   200] loss: 0.940
+[epoch 27] train_acc=0.651
+[epoch 27] test_acc=0.662
+
+[epoch 28, batch   200] loss: 0.923
+[epoch 28] train_acc=0.663
+[epoch 28] test_acc=0.666
+
+[epoch 29, batch   200] loss: 0.925
+[epoch 29] train_acc=0.660
+[epoch 29] test_acc=0.666
+
+[epoch 30, batch   200] loss: 0.928
+[epoch 30] train_acc=0.660
+[epoch 30] test_acc=0.655
+
+
+Confusion matrix (rows=true, cols=pred):
+                air_co car_ho childr dog_ba drilli engine gun_sh jackha siren  street
+air_conditione |     34      0      8      0     12      6      0      0      5     35
+car_horn       |      1     22      0      0      1      0      0      4      0      0
+children_playi |      5      0     90      3      0      0      0      0      0      2
+dog_bark       |      7      5     16     61      6      0      1      0      0      4
+drilling       |      3      1      2      1     85      0      5      0      2      1
+engine_idling  |     34      0      2      0      0     47      0     24      0      0
+gun_shot       |      0      0      0      0      0      0     46      0      0      0
+jackhammer     |     32      0      0      0      0      4      0     32      0      0
+siren          |     26      0      1      1      0      0      0      0     43      3
+street_music   |      8      4      9      0      0      0      0      0      0     79
+
+Per-class recall:
+air_conditioner : 0.340 (34/100)
+car_horn        : 0.786 (22/28)
+children_playing: 0.900 (90/100)
+dog_bark        : 0.610 (61/100)
+drilling        : 0.850 (85/100)
+engine_idling   : 0.439 (47/107)
+gun_shot        : 1.000 (46/46)
+jackhammer      : 0.471 (32/68)
+siren           : 0.581 (43/74)
+street_music    : 0.790 (79/100)
+
+ 
+ 
+Test fold 6: accuracy=0.6549 | time=276.75s | saved=models/model_testfold_6.pt
+ 
+ 
+
+Fold 7: train mean=-17.0646, std=31.6143
+class counts: [900, 401, 900, 900, 900, 894, 323, 924, 852, 900]
+[epoch 1, batch   200] loss: 1.947
+[epoch 1] train_acc=0.280
+[epoch 1] test_acc=0.259
+
+[epoch 2, batch   200] loss: 1.633
+[epoch 2] train_acc=0.389
+[epoch 2] test_acc=0.470
+
+[epoch 3, batch   200] loss: 1.483
+[epoch 3] train_acc=0.442
+[epoch 3] test_acc=0.512
+
+[epoch 4, batch   200] loss: 1.390
+[epoch 4] train_acc=0.480
+[epoch 4] test_acc=0.567
+
+[epoch 5, batch   200] loss: 1.328
+[epoch 5] train_acc=0.505
+[epoch 5] test_acc=0.518
+
+[epoch 6, batch   200] loss: 1.276
+[epoch 6] train_acc=0.523
+[epoch 6] test_acc=0.584
+
+[epoch 7, batch   200] loss: 1.231
+[epoch 7] train_acc=0.534
+[epoch 7] test_acc=0.496
+
+[epoch 8, batch   200] loss: 1.199
+[epoch 8] train_acc=0.550
+[epoch 8] test_acc=0.575
+
+[epoch 9, batch   200] loss: 1.169
+[epoch 9] train_acc=0.565
+[epoch 9] test_acc=0.674
+
+[epoch 10, batch   200] loss: 1.135
+[epoch 10] train_acc=0.576
+[epoch 10] test_acc=0.567
+
+[epoch 11, batch   200] loss: 1.106
+[epoch 11] train_acc=0.588
+[epoch 11] test_acc=0.471
+
+[epoch 12, batch   200] loss: 1.097
+[epoch 12] train_acc=0.593
+[epoch 12] test_acc=0.642
+
+[epoch 13, batch   200] loss: 1.090
+[epoch 13] train_acc=0.595
+[epoch 13] test_acc=0.595
+
+[epoch 14, batch   200] loss: 1.044
+[epoch 14] train_acc=0.609
+[epoch 14] test_acc=0.665
+
+[epoch 15, batch   200] loss: 1.037
+[epoch 15] train_acc=0.611
+[epoch 15] test_acc=0.576
+
+[epoch 16, batch   200] loss: 1.033
+[epoch 16] train_acc=0.611
+[epoch 16] test_acc=0.661
+
+[epoch 17, batch   200] loss: 1.001
+[epoch 17] train_acc=0.629
+[epoch 17] test_acc=0.616
+
+[epoch 18, batch   200] loss: 1.000
+[epoch 18] train_acc=0.632
+[epoch 18] test_acc=0.604
+
+[epoch 19, batch   200] loss: 0.962
+[epoch 19] train_acc=0.636
+[epoch 19] test_acc=0.631
+
+[epoch 20, batch   200] loss: 0.957
+[epoch 20] train_acc=0.644
+[epoch 20] test_acc=0.708
+
+[epoch 21, batch   200] loss: 0.940
+[epoch 21] train_acc=0.649
+[epoch 21] test_acc=0.625
+
+[epoch 22, batch   200] loss: 0.942
+[epoch 22] train_acc=0.642
+[epoch 22] test_acc=0.666
+
+[epoch 23, batch   200] loss: 0.945
+[epoch 23] train_acc=0.649
+[epoch 23] test_acc=0.716
+
+[epoch 24, batch   200] loss: 0.933
+[epoch 24] train_acc=0.659
+[epoch 24] test_acc=0.704
+
+[epoch 25, batch   200] loss: 0.915
+[epoch 25] train_acc=0.662
+[epoch 25] test_acc=0.696
+
+[epoch 26, batch   200] loss: 0.931
+[epoch 26] train_acc=0.652
+[epoch 26] test_acc=0.665
+
+[epoch 27, batch   200] loss: 0.922
+[epoch 27] train_acc=0.653
+[epoch 27] test_acc=0.686
+
+[epoch 28, batch   200] loss: 0.929
+[epoch 28] train_acc=0.657
+[epoch 28] test_acc=0.681
+
+[epoch 29, batch   200] loss: 0.910
+[epoch 29] train_acc=0.661
+[epoch 29] test_acc=0.706
+
+[epoch 30, batch   200] loss: 0.923
+[epoch 30] train_acc=0.663
+[epoch 30] test_acc=0.715
+
+
+Confusion matrix (rows=true, cols=pred):
+                air_co car_ho childr dog_ba drilli engine gun_sh jackha siren  street
+air_conditione |     84      0      0      0      0     16      0      0      0      0
+car_horn       |      0     19      0      0      1      0      0      0      1      7
+children_playi |      7      0     85      4      0      1      0      0      2      1
+dog_bark       |      5      1     12     72      0      0      4      0      3      3
+drilling       |     17      3      0      1     74      4      0      0      0      1
+engine_idling  |     13      0      0      0      0     90      1      2      0      0
+gun_shot       |      0      0      0      0      0      0     51      0      0      0
+jackhammer     |     49      0      0      0     12      5      0     10      0      0
+siren          |     23      3      6      5      0      0      0      0     26     14
+street_music   |      3      0      5      0      1      1      0      0      2     88
+
+Per-class recall:
+air_conditioner : 0.840 (84/100)
+car_horn        : 0.679 (19/28)
+children_playing: 0.850 (85/100)
+dog_bark        : 0.720 (72/100)
+drilling        : 0.740 (74/100)
+engine_idling   : 0.849 (90/106)
+gun_shot        : 1.000 (51/51)
+jackhammer      : 0.132 (10/76)
+siren           : 0.338 (26/77)
+street_music    : 0.880 (88/100)
+
+ 
+ 
+Test fold 7: accuracy=0.7148 | time=294.72s | saved=models/model_testfold_7.pt
+ 
+ 
+
+Fold 8: train mean=-16.8389, std=31.3665
+class counts: [900, 399, 900, 900, 900, 912, 344, 922, 849, 900]
+[epoch 1, batch   200] loss: 1.875
+[epoch 1] train_acc=0.302
+[epoch 1] test_acc=0.329
+
+[epoch 2, batch   200] loss: 1.572
+[epoch 2] train_acc=0.410
+[epoch 2] test_acc=0.293
+
+[epoch 3, batch   200] loss: 1.431
+[epoch 3] train_acc=0.475
+[epoch 3] test_acc=0.454
+
+[epoch 4, batch   200] loss: 1.328
+[epoch 4] train_acc=0.504
+[epoch 4] test_acc=0.516
+
+[epoch 5, batch   200] loss: 1.264
+[epoch 5] train_acc=0.529
+[epoch 5] test_acc=0.440
+
+[epoch 6, batch   200] loss: 1.219
+[epoch 6] train_acc=0.547
+[epoch 6] test_acc=0.521
+
+[epoch 7, batch   200] loss: 1.171
+[epoch 7] train_acc=0.566
+[epoch 7] test_acc=0.519
+
+[epoch 8, batch   200] loss: 1.140
+[epoch 8] train_acc=0.577
+[epoch 8] test_acc=0.540
+
+[epoch 9, batch   200] loss: 1.118
+[epoch 9] train_acc=0.589
+[epoch 9] test_acc=0.483
+
+[epoch 10, batch   200] loss: 1.080
+[epoch 10] train_acc=0.606
+[epoch 10] test_acc=0.592
+
+[epoch 11, batch   200] loss: 1.095
+[epoch 11] train_acc=0.593
+[epoch 11] test_acc=0.471
+
+[epoch 12, batch   200] loss: 1.043
+[epoch 12] train_acc=0.610
+[epoch 12] test_acc=0.546
+
+[epoch 13, batch   200] loss: 1.032
+[epoch 13] train_acc=0.617
+[epoch 13] test_acc=0.582
+
+[epoch 14, batch   200] loss: 1.020
+[epoch 14] train_acc=0.616
+[epoch 14] test_acc=0.555
+
+[epoch 15, batch   200] loss: 1.014
+[epoch 15] train_acc=0.626
+[epoch 15] test_acc=0.535
+
+[epoch 16, batch   200] loss: 1.005
+[epoch 16] train_acc=0.628
+[epoch 16] test_acc=0.619
+
+[epoch 17, batch   200] loss: 0.964
+[epoch 17] train_acc=0.638
+[epoch 17] test_acc=0.519
+
+[epoch 18, batch   200] loss: 0.963
+[epoch 18] train_acc=0.643
+[epoch 18] test_acc=0.578
+
+[epoch 19, batch   200] loss: 0.951
+[epoch 19] train_acc=0.650
+[epoch 19] test_acc=0.550
+
+[epoch 20, batch   200] loss: 0.954
+[epoch 20] train_acc=0.649
+[epoch 20] test_acc=0.552
+
+[epoch 21, batch   200] loss: 0.930
+[epoch 21] train_acc=0.654
+[epoch 21] test_acc=0.572
+
+[epoch 22, batch   200] loss: 0.930
+[epoch 22] train_acc=0.648
+[epoch 22] test_acc=0.619
+
+[epoch 23, batch   200] loss: 0.915
+[epoch 23] train_acc=0.660
+[epoch 23] test_acc=0.586
+
+[epoch 24, batch   200] loss: 0.912
+[epoch 24] train_acc=0.662
+[epoch 24] test_acc=0.627
+
+[epoch 25, batch   200] loss: 0.887
+[epoch 25] train_acc=0.670
+[epoch 25] test_acc=0.588
+
+[epoch 26, batch   200] loss: 0.890
+[epoch 26] train_acc=0.666
+[epoch 26] test_acc=0.573
+
+[epoch 27, batch   200] loss: 0.907
+[epoch 27] train_acc=0.661
+[epoch 27] test_acc=0.613
+
+[epoch 28, batch   200] loss: 0.906
+[epoch 28] train_acc=0.662
+[epoch 28] test_acc=0.607
+
+[epoch 29, batch   200] loss: 0.898
+[epoch 29] train_acc=0.664
+[epoch 29] test_acc=0.597
+
+[epoch 30, batch   200] loss: 0.891
+[epoch 30] train_acc=0.679
+[epoch 30] test_acc=0.584
+
+
+Confusion matrix (rows=true, cols=pred):
+                air_co car_ho childr dog_ba drilli engine gun_sh jackha siren  street
+air_conditione |      6      0      7      0      7     32      0     24      0     24
+car_horn       |      0     22      0      0      0      0      0      0      0      8
+children_playi |     10      0     66      8      0      5      2      0      7      2
+dog_bark       |      7      3      9     70      0      6      1      0      1      3
+drilling       |      3      5      3      2     85      1      0      0      0      1
+engine_idling  |      4      3      3      0      2     61      1     13      1      0
+gun_shot       |      0      0      0      0      0      0     30      0      0      0
+jackhammer     |      0      0      0      0     39      0      0     39      0      0
+siren          |      0      7      0      1      0      2      0     28     36      6
+street_music   |      8      1      6     11      4      0      3      3      8     56
+
+Per-class recall:
+air_conditioner : 0.060 (6/100)
+car_horn        : 0.733 (22/30)
+children_playing: 0.660 (66/100)
+dog_bark        : 0.700 (70/100)
+drilling        : 0.850 (85/100)
+engine_idling   : 0.693 (61/88)
+gun_shot        : 1.000 (30/30)
+jackhammer      : 0.500 (39/78)
+siren           : 0.450 (36/80)
+street_music    : 0.560 (56/100)
+
+ 
+ 
+Test fold 8: accuracy=0.5844 | time=533.47s | saved=models/model_testfold_8.pt
+ 
+ 
+
+Fold 9: train mean=-16.8655, std=31.5188
+class counts: [900, 397, 900, 900, 900, 911, 343, 918, 847, 900]
+[epoch 1, batch   200] loss: 1.904
+[epoch 1] train_acc=0.291
+[epoch 1] test_acc=0.402
+
+[epoch 2, batch   200] loss: 1.606
+[epoch 2] train_acc=0.397
+[epoch 2] test_acc=0.451
+
+[epoch 3, batch   200] loss: 1.471
+[epoch 3] train_acc=0.448
+[epoch 3] test_acc=0.567
+
+[epoch 4, batch   200] loss: 1.373
+[epoch 4] train_acc=0.480
+[epoch 4] test_acc=0.510
+
+[epoch 5, batch   200] loss: 1.308
+[epoch 5] train_acc=0.499
+[epoch 5] test_acc=0.494
+
+[epoch 6, batch   200] loss: 1.263
+[epoch 6] train_acc=0.534
+[epoch 6] test_acc=0.489
+
+[epoch 7, batch   200] loss: 1.221
+[epoch 7] train_acc=0.540
+[epoch 7] test_acc=0.570
+
+[epoch 8, batch   200] loss: 1.208
+[epoch 8] train_acc=0.557
+[epoch 8] test_acc=0.696
+
+[epoch 9, batch   200] loss: 1.171
+[epoch 9] train_acc=0.561
+[epoch 9] test_acc=0.635
+
+[epoch 10, batch   200] loss: 1.139
+[epoch 10] train_acc=0.572
+[epoch 10] test_acc=0.638
+
+[epoch 11, batch   200] loss: 1.107
+[epoch 11] train_acc=0.584
+[epoch 11] test_acc=0.560
+
+[epoch 12, batch   200] loss: 1.080
+[epoch 12] train_acc=0.587
+[epoch 12] test_acc=0.621
+
+[epoch 13, batch   200] loss: 1.060
+[epoch 13] train_acc=0.610
+[epoch 13] test_acc=0.685
+
+[epoch 14, batch   200] loss: 1.063
+[epoch 14] train_acc=0.606
+[epoch 14] test_acc=0.613
+
+[epoch 15, batch   200] loss: 1.041
+[epoch 15] train_acc=0.613
+[epoch 15] test_acc=0.641
+
+[epoch 16, batch   200] loss: 1.035
+[epoch 16] train_acc=0.619
+[epoch 16] test_acc=0.580
+
+[epoch 17, batch   200] loss: 1.024
+[epoch 17] train_acc=0.623
+[epoch 17] test_acc=0.708
+
+[epoch 18, batch   200] loss: 1.011
+[epoch 18] train_acc=0.626
+[epoch 18] test_acc=0.640
+
+[epoch 19, batch   200] loss: 0.984
+[epoch 19] train_acc=0.632
+[epoch 19] test_acc=0.750
+
+[epoch 20, batch   200] loss: 0.953
+[epoch 20] train_acc=0.636
+[epoch 20] test_acc=0.686
+
+[epoch 21, batch   200] loss: 0.965
+[epoch 21] train_acc=0.639
+[epoch 21] test_acc=0.659
+
+[epoch 22, batch   200] loss: 0.957
+[epoch 22] train_acc=0.640
+[epoch 22] test_acc=0.662
+
+[epoch 23, batch   200] loss: 0.957
+[epoch 23] train_acc=0.642
+[epoch 23] test_acc=0.737
+
+[epoch 24, batch   200] loss: 0.945
+[epoch 24] train_acc=0.647
+[epoch 24] test_acc=0.721
+
+[epoch 25, batch   200] loss: 0.950
+[epoch 25] train_acc=0.650
+[epoch 25] test_acc=0.734
+
+[epoch 26, batch   200] loss: 0.944
+[epoch 26] train_acc=0.650
+[epoch 26] test_acc=0.739
+
+[epoch 27, batch   200] loss: 0.937
+[epoch 27] train_acc=0.653
+[epoch 27] test_acc=0.733
+
+[epoch 28, batch   200] loss: 0.935
+[epoch 28] train_acc=0.657
+[epoch 28] test_acc=0.730
+
+[epoch 29, batch   200] loss: 0.930
+[epoch 29] train_acc=0.654
+[epoch 29] test_acc=0.738
+
+[epoch 30, batch   200] loss: 0.930
+[epoch 30] train_acc=0.648
+[epoch 30] test_acc=0.725
+
+
+Confusion matrix (rows=true, cols=pred):
+                air_co car_ho childr dog_ba drilli engine gun_sh jackha siren  street
+air_conditione |     43      0      5     11      3     13      0      0      0     25
+car_horn       |      0     32      0      0      0      0      0      0      0      0
+children_playi |      4      0     77     13      0      0      0      0      6      0
+dog_bark       |      7      1      8     65      0      8      4      0      6      1
+drilling       |      5      0      0      1     73      0      0     21      0      0
+engine_idling  |     12      0      0      0      0     74      0      1      2      0
+gun_shot       |      0      0      0      0      0      0     31      0      0      0
+jackhammer     |      5      0      0      0      2      0      0     75      0      0
+siren          |      1      0     29      2      0      4      0      0     46      0
+street_music   |      1      3     16      0      0      0      0      0      4     76
+
+Per-class recall:
+air_conditioner : 0.430 (43/100)
+car_horn        : 1.000 (32/32)
+children_playing: 0.770 (77/100)
+dog_bark        : 0.650 (65/100)
+drilling        : 0.730 (73/100)
+engine_idling   : 0.831 (74/89)
+gun_shot        : 1.000 (31/31)
+jackhammer      : 0.915 (75/82)
+siren           : 0.561 (46/82)
+street_music    : 0.760 (76/100)
+
+ 
+ 
+Test fold 9: accuracy=0.7255 | time=626.60s | saved=models/model_testfold_9.pt
+ 
+ 
+
+Fold 10: train mean=-16.9972, std=31.5269
+class counts: [900, 396, 900, 900, 900, 907, 342, 904, 846, 900]
+[epoch 1, batch   200] loss: 1.890
+[epoch 1] train_acc=0.302
+[epoch 1] test_acc=0.478
+
+[epoch 2, batch   200] loss: 1.593
+[epoch 2] train_acc=0.411
+[epoch 2] test_acc=0.498
+
+[epoch 3, batch   200] loss: 1.470
+[epoch 3] train_acc=0.455
+[epoch 3] test_acc=0.352
+
+[epoch 4, batch   200] loss: 1.379
+[epoch 4] train_acc=0.488
+[epoch 4] test_acc=0.575
+
+[epoch 5, batch   200] loss: 1.293
+[epoch 5] train_acc=0.516
+[epoch 5] test_acc=0.484
+
+[epoch 6, batch   200] loss: 1.243
+[epoch 6] train_acc=0.533
+[epoch 6] test_acc=0.568
+
+[epoch 7, batch   200] loss: 1.188
+[epoch 7] train_acc=0.554
+[epoch 7] test_acc=0.640
+
+[epoch 8, batch   200] loss: 1.203
+[epoch 8] train_acc=0.551
+[epoch 8] test_acc=0.542
+
+[epoch 9, batch   200] loss: 1.172
+[epoch 9] train_acc=0.563
+[epoch 9] test_acc=0.559
+
+[epoch 10, batch   200] loss: 1.140
+[epoch 10] train_acc=0.574
+[epoch 10] test_acc=0.542
+
+[epoch 11, batch   200] loss: 1.097
+[epoch 11] train_acc=0.598
+[epoch 11] test_acc=0.559
+
+[epoch 12, batch   200] loss: 1.080
+[epoch 12] train_acc=0.598
+[epoch 12] test_acc=0.626
+
+[epoch 13, batch   200] loss: 1.067
+[epoch 13] train_acc=0.600
+[epoch 13] test_acc=0.634
+
+[epoch 14, batch   200] loss: 1.050
+[epoch 14] train_acc=0.608
+[epoch 14] test_acc=0.643
+
+[epoch 15, batch   200] loss: 1.029
+[epoch 15] train_acc=0.607
+[epoch 15] test_acc=0.625
+
+[epoch 16, batch   200] loss: 1.010
+[epoch 16] train_acc=0.625
+[epoch 16] test_acc=0.621
+
+[epoch 17, batch   200] loss: 0.987
+[epoch 17] train_acc=0.638
+[epoch 17] test_acc=0.625
+
+[epoch 18, batch   200] loss: 1.002
+[epoch 18] train_acc=0.627
+[epoch 18] test_acc=0.619
+
+[epoch 19, batch   200] loss: 0.970
+[epoch 19] train_acc=0.630
+[epoch 19] test_acc=0.563
+
+[epoch 20, batch   200] loss: 0.962
+[epoch 20] train_acc=0.632
+[epoch 20] test_acc=0.670
+
+[epoch 21, batch   200] loss: 0.959
+[epoch 21] train_acc=0.644
+[epoch 21] test_acc=0.638
+
+[epoch 22, batch   200] loss: 0.953
+[epoch 22] train_acc=0.644
+[epoch 22] test_acc=0.683
+
+[epoch 23, batch   200] loss: 0.939
+[epoch 23] train_acc=0.647
+[epoch 23] test_acc=0.693
+
+[epoch 24, batch   200] loss: 0.917
+[epoch 24] train_acc=0.650
+[epoch 24] test_acc=0.694
+
+[epoch 25, batch   200] loss: 0.944
+[epoch 25] train_acc=0.647
+[epoch 25] test_acc=0.698
+
+[epoch 26, batch   200] loss: 0.926
+[epoch 26] train_acc=0.651
+[epoch 26] test_acc=0.701
+
+[epoch 27, batch   200] loss: 0.930
+[epoch 27] train_acc=0.658
+[epoch 27] test_acc=0.693
+
+[epoch 28, batch   200] loss: 0.936
+[epoch 28] train_acc=0.653
+[epoch 28] test_acc=0.700
+
+[epoch 29, batch   200] loss: 0.914
+[epoch 29] train_acc=0.660
+[epoch 29] test_acc=0.693
+
+[epoch 30, batch   200] loss: 0.917
+[epoch 30] train_acc=0.665
+[epoch 30] test_acc=0.701
+
+
+Confusion matrix (rows=true, cols=pred):
+                air_co car_ho childr dog_ba drilli engine gun_sh jackha siren  street
+air_conditione |     68      0      1      0     12     19      0      0      0      0
+car_horn       |      1     25      0      0      0      0      0      0      0      7
+children_playi |      8      0     76      4      4      1      0      0      5      2
+dog_bark       |      4      7     16     52      4      1      2      1      4      9
+drilling       |      6      0      0      2     84      0      0      0      0      8
+engine_idling  |     33      0      0      1      0     56      0      0      2      1
+gun_shot       |      0      0      0      0      0      0     32      0      0      0
+jackhammer     |      0      0      0      0     12      2      0     81      1      0
+siren          |     12      0     27      5      3      0      0      0     36      0
+street_music   |      1      5     11      2      1      0      0      0      3     77
+
+Per-class recall:
+air_conditioner : 0.680 (68/100)
+car_horn        : 0.758 (25/33)
+children_playing: 0.760 (76/100)
+dog_bark        : 0.520 (52/100)
+drilling        : 0.840 (84/100)
+engine_idling   : 0.602 (56/93)
+gun_shot        : 1.000 (32/32)
+jackhammer      : 0.844 (81/96)
+siren           : 0.434 (36/83)
+street_music    : 0.770 (77/100)
+
+ 
+ 
+Test fold 10: accuracy=0.7013 | time=1630.61s | saved=models/model_testfold_10.pt
+ 
+ 
+
+CV accuracy (mean ± std): 0.6687 ± 0.0555  (population std)
+CV fold accuracies: [0.7022, 0.6261, 0.5665, 0.6838, 0.7276, 0.6549, 0.7148, 0.5844, 0.7255, 0.7013]
